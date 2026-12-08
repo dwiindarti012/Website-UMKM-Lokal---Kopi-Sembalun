@@ -1,6 +1,6 @@
 var daftarMenu = [
   { nama: "Kopi Susu Gula Aren", harga: 15000 }, { nama: "Kopi Tubruk Sembalun", harga: 10000 }, { nama: "Es Kopi Rinjani", harga: 11200 },
-  { nama: "Americano", harga: 13000 }, { nama: "Coffe Latte", harga: 18000 }, { nama: "Kopi Coklat Panas", harga: 13600 }
+  { nama: "Americano", harga: 13000 }, { nama: "Coffee Latte", harga: 18000 }, { nama: "Kopi Coklat Panas", harga: 13600 }
 ];
 var form = document.querySelector("form");
 var $ = function (id) { return document.getElementById(id); };
